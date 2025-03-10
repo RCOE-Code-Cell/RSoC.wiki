@@ -39,9 +39,10 @@ Week 7: Testing, debugging, and refining functionality.
 Week 8: Complete documentation & finalize deployment.
 RSOC is an excellent opportunity for students to enhance their coding skills, build real-world projects, and contribute to the open-source community!
 
-Co ordinators : 
-Binish : 9769933734
+Coordinators: 
 Junaid : 7738812710
+Binish : 9769933734
+
 
 
 
