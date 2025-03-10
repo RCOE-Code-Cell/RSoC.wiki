@@ -1,4 +1,4 @@
-### the following projects are a part of RSoC 2024-25
+### The following projects are a part of RSoC 2024-25
 
 
 <table>
