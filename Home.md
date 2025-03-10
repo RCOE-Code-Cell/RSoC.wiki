@@ -6,10 +6,10 @@ The Rizvi Summer of Code (RSOC) is a student-driven open-source initiative aimed
 
 Event Timeline
 
-* Mentor Application Process: Deadline: February 25th, 2025 (for project submissions).
-* Evaluation Period: February 30th - 10th March, 2025 - Organizing committee reviews and selects promising projects.
-* Results Announcement: 10th March, 2025 - Selected projects will be officially announced.
-* Mentee Form Submission for 1st & 2nd Year Students: 10th March, 2025 - March 25th ,2025
+* Mentor Application Process: Deadline: February 25th, 2025 (for project submissions). (Closed)
+* Evaluation Period: February 30th - 10th March, 2025 - Organizing committee reviews and selects promising projects. (Closed)
+* Results Announcement: 10th March, 2025 - Selected projects will be officially announced. (Closed)
+* Mentee Form Submission for 1st & 2nd Year Students: 11th March, 2025 - March 25th ,2025
 * Online Inauguration: 26th March 2025 (Participants will be introduced to the workflow, and project details will be shared.)
 * Project Start Date: April 1st, 2025.
 * Project Completion Deadline: July 31st, 2025 - Participants must complete their proposed projects by this date.
