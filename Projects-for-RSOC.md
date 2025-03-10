@@ -18,7 +18,7 @@
       <td>3rd Year</td>
       <td>8468893572</td>
       <td>Be Placement-Ready: Rizvi’s Ultimate Engineering Roadmap</td>
-      <td>Sakshi_proposal_ - Sakshi Nadankar.pdf</td>
+      <td>[link](https://drive.google.com/open?id=14i38xx1nPNhb9VEq60d4Bs_SgBv8L3We)</td>
     </tr>
     <tr>
       <td>1/27/2025 20:09:02</td>
