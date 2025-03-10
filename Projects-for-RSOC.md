@@ -99,7 +99,7 @@
       <td>4th Year</td>
       <td>7559392311</td>
       <td>MuSync</td>
-      <td><a href="https://drive.google.com/open?id=1LwVn5aUH-g35gsGM-uR4BueU_XTvkQmH">link</a></td>
+      <td><a href="https://docs.google.com/document/d/1LwVn5aUH-g35gsGM-uR4BueU_XTvkQmH0VPj4_TiOSM/edit?usp=sharing">link</a></td>
     </tr>
   </tbody>
 </table>
