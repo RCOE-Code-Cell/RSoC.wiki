@@ -19,7 +19,7 @@ Application Process
 
 Students interested in participating must submit their **project proposals** through the **designated Google Form** (available from March 1st to March 15th, 2025). The form will be circulated within student groups:
 
-Mentee Form Link: https://docs.google.com/forms/d/e/1FAIpQLSdL4Ufy-989kOVwMBtSFx_8hUyQhC-hHan6msMyB4ya9uM_Nw/viewform
+Mentee Form Link: https://forms.gle/3wREktH45s25CsyX7
 
 Proposal Template: https://docs.google.com/document/d/1ITTq_qZ1ssJWbqqKrntGSnQ3g7haTyIv_a_bMbrZfTs/edit?usp=sharing
 
